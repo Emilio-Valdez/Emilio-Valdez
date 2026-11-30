@@ -8,7 +8,7 @@ Javascript, HTML, CSS...
 Python (like everyone), SQL, PHP (Laravel), HTML, CSS, Claude, Codex, Gemini.
 ## BADGES
 <a href="https://www.credly.com/badges/82b7c1cc-097b-4e6b-8139-b6b4e6db1d41">
-  <img src="./gcp-badge.png" alt="Google Cloud Engineering Certificate" width="150" />
+  <img src="./InsigniaGoogle1" alt="Google Cloud Engineering Certificate" width="150" />
 </a>
 
 <a href="https://www.credly.com/badges/5645cb38-16a7-493e-928b-51a7848469d6">
