@@ -3,7 +3,6 @@
 
 
 ## 🛠 Skills
-Javascript, HTML, CSS...
 
 Python (like everyone), SQL, PHP (Laravel), HTML, CSS, Claude, Codex, Gemini.
 ## BADGES
